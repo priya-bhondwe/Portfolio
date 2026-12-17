@@ -7,6 +7,7 @@ import Luxe from "../../Assets/Projects/Luxe Gleam.png";
 import tourist from "../../Assets/Projects/tourist.png";
 import printhub from "../../Assets/Projects/printhub.png";
 import figma from "../../Assets/Projects/figma-e-commerce.png";
+import foodSafety from "../../Assets/Projects/Supplier Food Safety Query portal.png";
 
 function Projects() {
   return (
@@ -43,7 +44,7 @@ function Projects() {
           <Col md={4} className="project-card">
             <ProjectCard
               isBlog={false}
-              imgPath={foodPortal}
+              imgPath={foodSafety}
               title="Supplier Food Safety Query Portal — UX/UI Design"
               description="The Supplier Food Safety Query Portal is a web-based platform designed to streamline communication and compliance between suppliers and quality teams within the food industry. This portal enables suppliers to submit food safety queries, upload documentation, track query status, and receive updates in a clear, intuitive interface — improving transparency and reducing compliance delays. The design process involved understanding supplier workflows, defining pain points in food safety documentation, and creating an interactive Figma that balances usability and regulatory requirements."
               demoLink="https://www.figma.com/design/ikgcVoww23AyKz4VnsBVxb/Supplier-Food-Safety-Query-Portal?node-id=1-5&p=f"
