@@ -5,6 +5,7 @@ import Particle from "../Particle";
 import hotel from "../../Assets/Projects/hotel.png";
 import Luxe from "../../Assets/Projects/Luxe Gleam.png";
 import tourist from "../../Assets/Projects/tourist.png";
+import tourist from "../../Assets/Projects/printhub.png";
 import figma from "../../Assets/Projects/figma-e-commerce.png";
 import foodPortal from "../../Assets/Projects/Supplier Food Safety Query portal.png";
 
@@ -20,6 +21,17 @@ function Projects() {
           Here are a few projects I've worked on recently.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={printhub}
+              isBlog={false}
+              title="PrintHubInk – Full-Stack Web-to-Print Platform"
+              description="A full-stack custom printing platform that allows customers to configure products, calculate instant pricing, design personalized artwork, make payments and track orders. Features an interactive Fabric.js artwork editor, secure authentication, role-based customer and admin dashboards, proof versioning, artwork approval workflows and order management. Integrated Razorpay test-mode payments and Supabase for database management and cloud storage.
+              Tech Stack: Next.js, React.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Fabric.js, Razorpay and Vercel."
+              ghLink="https://github.com/priya-bhondwe/printhubink"
+              demoLink="https://printhubink.vercel.app/"
+            />
+          </Col>
           <Col md={4} className="project-card">
             <ProjectCard
               isBlog={false}
